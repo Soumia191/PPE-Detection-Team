@@ -1,0 +1,347 @@
+/* PPE Vision V2 — complète le thème natif Streamlit (pas de Google Fonts). */
+
+.block-container {
+    padding-top: 12px;
+    padding-bottom: 24px;
+    max-width: 1280px;
+}
+
+header[data-testid="stHeader"] {
+    background: rgba(11, 17, 32, 0.92);
+    border-bottom: 1px solid #29364B;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #0F172A !important;
+    border-right: 1px solid #29364B;
+}
+
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] li,
+[data-testid="stSidebar"] .stCaption,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] span {
+    color: #CBD5E1 !important;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #F8FAFC !important;
+}
+
+[data-testid="stSidebar"] .stSlider label {
+    color: #F8FAFC !important;
+}
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background: transparent;
+    border-bottom: 1px solid #29364B;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background: #151F32;
+    border: 1px solid #29364B;
+    border-radius: 10px 10px 0 0;
+    color: #94A3B8;
+    padding: 8px 16px;
+}
+
+.stTabs [aria-selected="true"] {
+    background: #1E293B !important;
+    color: #22D3EE !important;
+    border-color: #29364B !important;
+}
+
+div[data-testid="stExpander"] details {
+    background: #151F32;
+    border: 1px solid #29364B;
+    border-radius: 12px;
+}
+
+section[data-testid="stFileUploader"] {
+    background: #151F32;
+    border: 1px dashed #29364B;
+    border-radius: 12px;
+    padding: 8px;
+}
+
+.stButton > button {
+    border-radius: 10px;
+    border: 1px solid #29364B;
+    font-weight: 600;
+}
+
+.stButton > button[kind="primary"] {
+    background: #0891B2;
+    border-color: #22D3EE;
+    color: #F8FAFC;
+}
+
+.stDownloadButton > button {
+    border-radius: 10px;
+    background: #1E293B;
+    border: 1px solid #29364B;
+    color: #F8FAFC;
+}
+
+div[data-testid="stDataFrame"] {
+    border: 1px solid #29364B;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.stAlert {
+    border-radius: 12px;
+}
+
+.pv-app-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 0 16px 0;
+    border-bottom: 1px solid #29364B;
+    margin-bottom: 16px;
+}
+
+.pv-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.pv-brand h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #F8FAFC;
+    letter-spacing: -0.02em;
+}
+
+.pv-brand p {
+    margin: 2px 0 0 0;
+    font-size: 0.88rem;
+    color: #94A3B8;
+}
+
+.pv-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.pv-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    border: 1px solid #29364B;
+    background: #151F32;
+    color: #CBD5E1;
+}
+
+.pv-badge--accent {
+    color: #22D3EE;
+    border-color: #164E63;
+}
+
+.pv-badge--ok .pv-dot {
+    background: #4ADE80;
+}
+
+.pv-badge--err .pv-dot {
+    background: #FB7185;
+}
+
+.pv-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.pv-disclaimer {
+    background: #151F32;
+    border: 1px solid #29364B;
+    border-left: 3px solid #FBBF24;
+    border-radius: 12px;
+    padding: 12px 16px;
+    color: #CBD5E1;
+    font-size: 0.88rem;
+    margin-bottom: 16px;
+}
+
+.pv-empty {
+    text-align: center;
+    padding: 32px 24px;
+    background: #151F32;
+    border: 1px solid #29364B;
+    border-radius: 14px;
+    margin: 16px 0;
+}
+
+.pv-empty h3 {
+    color: #F8FAFC;
+    margin: 12px 0 8px 0;
+}
+
+.pv-empty p {
+    color: #94A3B8;
+    margin: 0;
+}
+
+.pv-steps {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.pv-step {
+    flex: 1 1 160px;
+    max-width: 220px;
+    background: #1E293B;
+    border: 1px solid #29364B;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: left;
+}
+
+.pv-step strong {
+    color: #22D3EE;
+    font-size: 0.75rem;
+}
+
+.pv-step span {
+    display: block;
+    margin-top: 8px;
+    color: #CBD5E1;
+    font-size: 0.85rem;
+}
+
+.pv-kpi-main {
+    background: #151F32;
+    border: 1px solid #29364B;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    min-height: 108px;
+}
+
+.pv-kpi-main .title {
+    color: #94A3B8;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.pv-kpi-main .value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #F8FAFC;
+    margin-top: 8px;
+    line-height: 1;
+}
+
+.pv-kpi-main .icon-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.pv-kpi-compact {
+    background: #151F32;
+    border: 1px solid #29364B;
+    border-radius: 10px;
+    padding: 12px 16px;
+}
+
+.pv-kpi-compact .label {
+    color: #94A3B8;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+}
+
+.pv-kpi-compact .value {
+    color: #F8FAFC;
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+.pv-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    padding: 12px 16px;
+    background: #151F32;
+    border: 1px solid #29364B;
+    border-radius: 12px;
+    font-size: 0.82rem;
+    color: #CBD5E1;
+    margin-top: 12px;
+}
+
+.pv-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pv-swatch {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    flex-shrink: 0;
+}
+
+.pv-section-title {
+    color: #F8FAFC;
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 24px 0 12px 0;
+    padding-left: 12px;
+    border-left: 3px solid #22D3EE;
+}
+
+.pv-pending {
+    background: #1E293B;
+    border: 1px solid #FBBF24;
+    color: #FDE68A;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+}
+
+.pv-upload-zone {
+    background: #151F32;
+    border: 1px dashed #29364B;
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.pv-pipeline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 16px;
+    background: #151F32;
+    border: 1px solid #29364B;
+    border-radius: 12px;
+    color: #CBD5E1;
+    font-size: 0.9rem;
+}
+
+.pv-pipeline .arrow {
+    color: #22D3EE;
+    font-weight: bold;
+}
