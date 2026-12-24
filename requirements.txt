@@ -1,0 +1,9 @@
+torch==2.15.0
+torchvision==0.29.2
+ultralytics==8.4.226
+opencv-python==5.1.0.95
+streamlit==1.68.0
+numpy==2.4.6
+pillow==13.0.0
+matplotlib==3.11.2
+huggingface_hub==2.5.0

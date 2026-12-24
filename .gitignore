@@ -1,0 +1,33 @@
+# Environnement
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Système
+.DS_Store
+
+# Sorties d'entraînement Ultralytics
+runs/
+
+# Poids et artefacts volumineux
+*.pt
+!models/best.pt
+*.onnx
+*.engine
+
+# Données (le dataset n'est pas versionné)
+data/**
+!data/.gitkeep
+!data/data.yaml
+
+# Sorties générées
+outputs/**
+!outputs/.gitkeep
