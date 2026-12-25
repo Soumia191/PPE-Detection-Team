@@ -1,0 +1,19 @@
+# Detection of Personal Protective Equipment (PPE)
+# Source : https://universe.roboflow.com/roboflow-100/construction-safety-gsnvb/dataset/1
+# Miroir : https://huggingface.co/datasets/LibreYOLO/construction-safety-gsnvb
+# Licence : CC BY 4.0
+# Classes source retirees des annotations : no-helmet, no-vest.
+# Redimensionnement : Ultralytics LetterBox, imgsz=416 (proportions conservees).
+# Ce champ n'est pas lu par Ultralytics ; il se passe a l'entrainement : imgsz=416.
+# path est omis : Ultralytics utilise alors le dossier de ce fichier.
+# path: . serait le repertoire de lancement et ne trouverait pas images/train.
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 3
+names:
+  0: person
+  1: helmet
+  2: vest
